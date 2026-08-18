@@ -130,7 +130,7 @@ function proxy_off(){
 
 function deepseek_on(){
     export ANTHROPIC_BASE_URL=https://api.deepseek.com/anthropic
-    export ANTHROPIC_AUTH_TOKEN=sk-4ff504837eae4526a7d80555b52d12d5
+    export ANTHROPIC_AUTH_TOKEN=***
     export ANTHROPIC_MODEL=deepseek-v4-pro[1m]
     export ANTHROPIC_DEFAULT_OPUS_MODEL=deepseek-v4-pro[1m]
     export ANTHROPIC_DEFAULT_SONNET_MODEL=deepseek-v4-pro[1m]
